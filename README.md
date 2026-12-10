@@ -31,9 +31,9 @@
 
 ## 👤 About me
 
-I'm **Kyd Tantano Masong**, though most of my students know me as Teacher Kyd. I teach Computer Science at **Panyadee British International School of Samui** in Thailand, where I'm also the school's Full-Stack EdTech Designer-Developer.
+I'm **Kyd Tantano Masong**, though most of my students know me as Teacher Kyd. I teach Computer Science at an international school on the island of Samui in Thailand, where I'm also the school's Full-Stack EdTech Designer-Developer.
 
-**KTM EduTech** is the name I build under. Most of what I make starts in the classroom: something students struggle with, or a job that takes teachers longer than it should. I turn those into websites, tools and web apps that are simple to pick up and pleasant to use. I care most about interactive, child-centred learning, and about technology that actually earns its place in a lesson.
+**KTM EduTech** is the name I build under. Most of what I make starts in the classroom: something students struggle with, or a job that takes teachers longer than it should. I turn those into websites, tools, and web apps that are simple to pick up and pleasant to use. I care most about interactive, child-centred learning, and about technology that actually earns its place in a lesson.
 
 **What I do**
 
