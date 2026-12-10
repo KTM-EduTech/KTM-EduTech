@@ -20,9 +20,10 @@
 *Integrating education, technology and interactive learning to create meaningful digital experiences.*
 
 <a href="https://www.kydmasong.net/"><img src="https://img.shields.io/badge/Website-kydmasong.net-1C2B42?style=for-the-badge&logo=googlechrome&logoColor=B08B26&labelColor=1C2B42" alt="Website: kydmasong.net" /></a>
-<a href="https://www.linkedin.com/in/kydmasong/"><img src="https://img.shields.io/badge/LinkedIn-kydmasong-1C2B42?style=for-the-badge&logo=linkedin&logoColor=B08B26&labelColor=1C2B42" alt="LinkedIn: kydmasong" /></a>
-<a href="https://twitter.com/ktm_portfolio"><img src="https://img.shields.io/badge/X-ktm__portfolio-1C2B42?style=for-the-badge&logo=x&logoColor=B08B26&labelColor=1C2B42" alt="X: ktm_portfolio" /></a>
-<a href="mailto:contact@kydmasong.net"><img src="https://img.shields.io/badge/Email-contact@kydmasong.net-1C2B42?style=for-the-badge&logo=maildotru&logoColor=B08B26&labelColor=1C2B42" alt="Email: contact@kydmasong.net" /></a>
+<a href="https://www.linkedin.com/in/ktmedutech/"><img src="https://img.shields.io/badge/LinkedIn-KTM_EduTech-1C2B42?style=for-the-badge&logo=linkedin&logoColor=B08B26&labelColor=1C2B42" alt="LinkedIn: KTM EduTech" /></a>
+<a href="https://www.facebook.com/KTMEduTech/"><img src="https://img.shields.io/badge/Facebook-KTM_EduTech-1C2B42?style=for-the-badge&logo=facebook&logoColor=B08B26&labelColor=1C2B42" alt="Facebook: KTM EduTech" /></a>
+<a href="https://www.youtube.com/@KTMEduTech"><img src="https://img.shields.io/badge/YouTube-KTM_EduTech-1C2B42?style=for-the-badge&logo=youtube&logoColor=B08B26&labelColor=1C2B42" alt="YouTube: KTM EduTech" /></a>
+<a href="mailto:contact@kydmasong.net"><img src="https://img.shields.io/badge/Email-contact@kydmasong.net-1C2B42?style=for-the-badge&logo=gmail&logoColor=B08B26&labelColor=1C2B42" alt="Email: contact@kydmasong.net" /></a>
 
 </div>
 
@@ -185,9 +186,10 @@ I'm always happy to hear from educators, developers and anyone who cares about e
 | :--- | :--- |
 | 📧 **Email** | [contact@kydmasong.net](mailto:contact@kydmasong.net) |
 | 🌍 **Website** | [www.kydmasong.net](https://www.kydmasong.net/) |
-| 💼 **LinkedIn** | [in/kydmasong](https://www.linkedin.com/in/kydmasong/) |
+| 💼 **LinkedIn** | [in/ktmedutech](https://www.linkedin.com/in/ktmedutech/) |
 | 🐦 **X** | [@ktm_portfolio](https://twitter.com/ktm_portfolio) |
 | 🧪 **GitHub testing profile** | [kydmasong-dev](https://github.com/kydmasong-dev) |
+
 
 <div align="center">
 <br />
