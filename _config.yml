@@ -1,0 +1,8 @@
+# GitHub Pages (Jekyll) settings for https://ktm-edutech.github.io/KTM-EduTech/
+#
+# These two files were added by a GitBook sync in July 2024. GitBook's
+# {% embed %} tag is not a Jekyll (Liquid) tag, so building them stopped every
+# Pages deploy. They stay in the repo for GitBook, but Pages skips them.
+exclude:
+  - christmas-email-template.md
+  - SUMMARY.md
